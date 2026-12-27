@@ -26,3 +26,5 @@ A Python data analysis notebook (`student marks analyzer.ipynb`) for exploring, 
    ```bash
    git clone [https://github.com/programmer-ayan-lab/testing-1.git](https://github.com/programmer-ayan-lab/testing-1.git)
    cd testing-1
+## Author
+Ayan — [programmer-ayan-lab](https://github.com/programmer-ayan-lab)
